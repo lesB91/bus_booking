@@ -1,0 +1,151 @@
+<!DOCTYPE html><html class="light" lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"><meta content="mobile_tab" name="shell-type"><title>TransitGo</title><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "outline": "#6f797c", "tertiary-fixed": "#ffdcc3", "tertiary-fixed-dim": "#ffb77d", "on-secondary-fixed-variant": "#173bab", "on-primary-container": "#91d7ee", "outline-variant": "#bfc8cc", "primary-fixed-dim": "#8bd1e8", "on-tertiary-fixed-variant": "#6e3900", "on-background": "#141b2b", "surface-bright": "#f9f9ff", "error": "#ba1a1a", "secondary": "#3755c3", "on-primary-fixed-variant": "#004e5f", "tertiary-container": "#854600", "secondary-container": "#708cfd", "on-error-container": "#93000a", "surface-container-low": "#f1f3ff", "on-secondary-container": "#00217a", "on-tertiary-fixed": "#2f1500", "surface": "#f9f9ff", "inverse-on-surface": "#edf0ff", "surface-container-lowest": "#ffffff", "primary-fixed": "#b2ebff", "surface-tint": "#13677b", "secondary-fixed": "#dde1ff", "on-tertiary-container": "#ffbf8c", "surface-container-high": "#e1e8fd", "secondary-fixed-dim": "#b8c4ff", "on-surface": "#141b2b", "on-error": "#ffffff", "inverse-primary": "#8bd1e8", "on-surface-variant": "#3f484c", "primary-container": "#005f73", "surface-variant": "#dce2f7", "on-primary-fixed": "#001f27", "tertiary": "#633300", "on-secondary": "#ffffff", "inverse-surface": "#293040", "primary": "#004655", "surface-container": "#e9edff", "on-tertiary": "#ffffff", "on-secondary-fixed": "#001453", "surface-dim": "#d3daef", "on-primary": "#ffffff", "surface-container-highest": "#dce2f7", "error-container": "#ffdad6", "background": "#f9f9ff" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-md": "1rem", "space-xs": "0.25rem", "space-lg": "1.5rem", "space-xl": "2rem", "gutter-mobile": "0.75rem", "margin-mobile": "1rem", "space-sm": "0.5rem", "margin": "1rem", "gutter": "1rem" }, fontFamily: { "headline-lg-mobile": ["Inter"], "price-lg": ["Inter"], "headline-lg": ["Inter"], "display-lg-mobile": ["Inter"], "display-lg": ["Inter"], "timestamp-bold": ["Inter"], "body-sm": ["Inter"], "headline-md": ["Inter"], "label-md": ["Inter"], "body-md": ["Inter"], "body-lg": ["Inter"], "label-lg": ["Inter"], "label-sm": ["Inter"], "headline-sm": ["Inter"] }, fontSize: { "headline-lg-mobile": ["24px", {"lineHeight": "30px", "letterSpacing": "-0.01em", "fontWeight": "700"}], "price-lg": ["22px", {"lineHeight": "26px", "letterSpacing": "-0.01em", "fontWeight": "800"}], "headline-lg": ["28px", {"lineHeight": "34px", "letterSpacing": "-0.01em", "fontWeight": "700"}], "display-lg-mobile": ["30px", {"lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "800"}], "display-lg": ["36px", {"lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "800"}], "timestamp-bold": ["18px", {"lineHeight": "22px", "letterSpacing": "-0.01em", "fontWeight": "800"}], "body-sm": ["12px", {"lineHeight": "16px", "fontWeight": "400"}], "headline-md": ["20px", {"lineHeight": "26px", "fontWeight": "700"}], "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600"}], "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}], "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}], "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}], "label-sm": ["11px", {"lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "700"}], "headline-sm": ["18px", {"lineHeight": "24px", "fontWeight": "600"}] } } } };</script><style>@layer base{html,body{width:100%;margin:0;padding:0;background-color:#f9f9ff;color:#141b2b;}body{overscroll-behavior-y:none;font-family:'Inter',sans-serif;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}.material-symbols-outlined{font-variation-settings:'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 24;}</style></head><body class="bg-surface text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="flex items-center justify-between px-margin-mobile h-6 pt-1 text-on-surface-variant font-label-sm text-label-sm select-none"><span>09:41</span><div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[14px]">signal_cellular_alt</span><span class="material-symbols-outlined text-[14px]">wifi</span><span class="material-symbols-outlined text-[15px]">battery_full</span></div></div><div class="h-14 px-margin-mobile flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm"><img alt="TransitGo Bus Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrAHonE4ewJwWOlZq-UvQwSq91nooCRJM-r-GfKCKLlqborueV8Vud_exXn7EQ4HvAypcm1XDJlpykqeF-F8xkVkhNUEWBMEacN9PCpzm3zTTtO_Jb82agQA2D5b_pg7fFu7IGNhZzpILCkg3SHIGQTyG031X4fkcBhz3PSNlQgh9a7VgCoceliWfw5_ckUKEFUel6UaHPPsha1Hs-KoZ4d1a7uCeHrzXG1l6lB-E2gcbg"><div class="flex flex-col"><span class="font-label-sm text-label-sm text-on-surface-variant leading-none uppercase tracking-wider">TransitGo</span><span class="font-headline-sm text-headline-sm text-on-surface leading-tight">Search</span></div></div><div class="flex items-center gap-space-sm"><button aria-label="Switch City" class="h-11 px-space-sm rounded-full bg-surface-container-low flex items-center gap-space-xs text-on-surface hover:bg-surface-container transition-colors"><span class="material-symbols-outlined text-secondary text-[18px]">near_me</span><span class="font-label-md text-label-md">Nairobi</span><span class="material-symbols-outlined text-outline text-[16px]">expand_more</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 flex flex-col relative w-full px-margin-mobile pt-20 pb-24 bg-surface"><div class="flex flex-col w-full pb-6 space-y-space-md">
+<!-- Friendly Welcoming Banner -->
+<div class="flex flex-col space-y-1">
+<div class="flex items-center justify-between">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface tracking-tight">
+        Good morning, Alex ðŸ‘‹
+      </h1>
+<span class="inline-flex items-center gap-1 px-space-xs py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary animate-pulse"></span>
+        Live On-time
+      </span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Where are you heading today?</p>
+</div>
+<!-- Service Mode Switcher Tabs -->
+<div class="flex items-center p-1 rounded-full bg-surface-container-high shadow-inner">
+<button class="flex-1 py-2 rounded-full bg-primary text-on-primary font-label-lg text-label-lg shadow-sm flex items-center justify-center gap-1.5 transition-all" id="mode-intercity">
+<span class="material-symbols-outlined text-[18px]">directions_bus</span>
+<span>Intercity Coach</span>
+</button>
+<button class="flex-1 py-2 rounded-full text-on-surface-variant font-label-lg text-label-lg flex items-center justify-center gap-1.5 transition-all" id="mode-local">
+<span class="material-symbols-outlined text-[18px]">commute</span>
+<span>Local Express</span>
+</button>
+</div>
+<!-- Recent Searches Quick Tap Strip -->
+<div class="flex flex-col space-y-1.5">
+<div class="flex items-center justify-between px-0.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Fast Re-Book</span>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">2 saved</span>
+</div>
+<div class="flex items-center gap-2 overflow-x-auto no-scrollbar py-0.5"><button class="flex items-center gap-2 px-3 py-2 rounded-full bg-surface-container-lowest shadow-sm active:scale-95 transition-transform shrink-0 text-left"><span class="w-6 h-6 rounded-full bg-primary-fixed flex items-center justify-center text-on-primary-fixed shrink-0"><span class="material-symbols-outlined text-[14px]">history</span></span><div class="flex flex-col pr-1"><span class="font-label-sm text-label-sm text-on-surface font-bold leading-tight">Nairobi â†’ Nakuru</span><span class="font-body-sm text-body-sm text-on-surface-variant text-[11px] leading-none">From KSh 800</span></div><span class="material-symbols-outlined text-secondary text-[16px]">bolt</span></button><button class="flex items-center gap-2 px-3 py-2 rounded-full bg-surface-container-lowest shadow-sm active:scale-95 transition-transform shrink-0 text-left"><span class="w-6 h-6 rounded-full bg-primary-fixed flex items-center justify-center text-on-primary-fixed shrink-0"><span class="material-symbols-outlined text-[14px]">history</span></span><div class="flex flex-col pr-1"><span class="font-label-sm text-label-sm text-on-surface font-bold leading-tight">Nairobi â†’ Kisumu</span><span class="font-body-sm text-body-sm text-on-surface-variant text-[11px] leading-none">From KSh 1,500</span></div><span class="material-symbols-outlined text-secondary text-[16px]">bolt</span></button></div>
+</div>
+<!-- Main Search Card (Pristine tactile surface, high accessibility contrast) -->
+<div class="relative bg-surface-container-lowest rounded-xl p-space-md shadow-md flex flex-col space-y-3">
+<!-- From / To Terminals with Connected Node Line -->
+<div class="relative flex flex-col space-y-2">
+<!-- Route path connector icon track -->
+<div class="absolute left-4 top-5 bottom-5 w-0.5 bg-surface-container-high z-0 pointer-events-none"></div>
+<!-- Departure terminal field -->
+<div class="relative z-10 flex items-center gap-3 p-2.5 rounded-lg bg-surface-container-low transition-colors focus-within:bg-surface-container">
+<span class="w-7 h-7 rounded-full bg-primary-container text-on-primary flex items-center justify-center shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[16px]">trip_origin</span>
+</span>
+<div class="flex-1 min-w-0">
+<label class="block font-label-sm text-label-sm text-on-surface-variant tracking-wider uppercase">From</label>
+<input class="w-full bg-transparent font-headline-sm text-headline-sm text-on-surface truncate font-semibold focus:outline-none" id="input-from" type="text" value="Nairobi, Machakos Country Bus / OTC">
+</div>
+</div>
+<!-- Station Swap Button Overlap -->
+<div class="absolute right-3 top-1/2 -translate-y-1/2 z-20">
+<button aria-label="Swap origin and destination" class="w-9 h-9 rounded-full bg-surface-container-lowest shadow-md flex items-center justify-center text-secondary active:rotate-180 transition-transform duration-300" id="btn-swap">
+<span class="material-symbols-outlined text-[20px]">swap_vert</span>
+</button>
+</div>
+<!-- Arrival terminal field -->
+<div class="relative z-10 flex items-center gap-3 p-2.5 rounded-lg bg-surface-container-low transition-colors focus-within:bg-surface-container">
+<span class="w-7 h-7 rounded-full bg-secondary text-on-secondary flex items-center justify-center shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+</span>
+<div class="flex-1 min-w-0 pr-8">
+<label class="block font-label-sm text-label-sm text-on-surface-variant tracking-wider uppercase">To</label>
+<input class="w-full bg-transparent font-headline-sm text-headline-sm text-on-surface truncate font-semibold focus:outline-none" id="input-to" type="text" value="Kisumu, Bus Park / Mega City">
+</div>
+</div>
+</div>
+<!-- Date & Passengers Dual Selectors -->
+<div class="grid grid-cols-2 gap-2 pt-1">
+<!-- Travel Date Pill Box -->
+<button class="flex items-center gap-2.5 p-2.5 rounded-lg bg-surface-container-low text-left active:bg-surface-container transition-colors"><div class="w-8 h-8 rounded-lg bg-surface-container-lowest flex items-center justify-center text-primary shadow-xs shrink-0"><span class="material-symbols-outlined text-[20px]">calendar_today</span></div><div class="flex flex-col min-w-0"><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Date</span><span class="font-label-lg text-label-lg text-on-surface font-bold truncate">Tomorrow, 25 Oct</span></div></button>
+<!-- Passenger Count Pill Box -->
+<button class="flex items-center gap-2.5 p-2.5 rounded-lg bg-surface-container-low text-left active:bg-surface-container transition-colors">
+<div class="w-8 h-8 rounded-lg bg-surface-container-lowest flex items-center justify-center text-primary shadow-xs shrink-0">
+<span class="material-symbols-outlined text-[20px]">group</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Passengers</span>
+<span class="font-label-lg text-label-lg text-on-surface font-bold truncate">1 Adult</span>
+</div>
+</button>
+</div>
+<!-- Express Confirmation Toggle -->
+<div class="flex items-center justify-between px-1 pt-0.5">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-tertiary-container text-[18px]">verified</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Guaranteed seat assignment</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm">Free Wi-Fi</span>
+</div>
+<!-- Primary Search Action Button -->
+<button class="w-full h-12 rounded-full bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg font-bold flex items-center justify-center gap-2 shadow-md active:scale-[0.98] transition-all">
+<span>Search Buses</span>
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+</div>
+<!-- City Skyline Visual Vignette -->
+<div class="relative w-full h-24 rounded-xl overflow-hidden shadow-sm">
+<img class="w-full h-full object-cover" data-alt="A modern intercity express bus cruising gracefully along an elevated metropolitan highway at golden morning sunrise, soft sun rays reflecting on glass high-rises in the distance, cinematic lighting with rich cobalt teal and warm amber highlights, high-resolution lifestyle transit photograph" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBF8d1clFQa64UmTS7jV_UPHaW4EbWTZww-SUwxPo3D-fBjQ0KtBpAKigX5QvI04cxZi3kuoUszSCUR-osvjcD3fgrd3s9OGQDZlyXch1m4E5XgGJBM8ZjCsJ8g1CMEnm8-gWNegjbIVMprhZ81-QwJhwQrHvxxbJpH-81Xgi1vSAhvFpCis99sA-L4YE1c57Bx_kda5EH2Cj4D8HNW4hi8WIsHyDxCtEBS-K7o1l_l">
+<div class="absolute inset-0 bg-gradient-to-r from-primary/80 via-primary/40 to-transparent flex items-center px-space-md">
+<div class="flex flex-col text-on-primary max-w-[210px]"><span class="font-label-sm text-label-sm uppercase tracking-wider opacity-90">Holiday Getaway</span><span class="font-headline-sm text-headline-sm leading-tight font-extrabold">Save 15% on Western &amp; Coast Trips</span></div>
+</div>
+</div>
+<!-- Popular Intercity Routes Section -->
+<div class="flex flex-col space-y-space-sm pt-1">
+<div class="flex items-center justify-between px-0.5">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-[20px]">trending_up</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">Popular Intercity Routes</h2>
+</div>
+<a class="font-label-md text-label-md text-secondary hover:underline flex items-center gap-0.5" href="#">
+<span>View all</span>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</a>
+</div>
+<!-- Route Cards List -->
+<div class="flex flex-col space-y-2.5"><div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-shadow flex flex-col space-y-2.5"><div class="flex items-start justify-between"><div class="flex flex-col"><div class="flex items-center gap-1.5"><span class="font-headline-sm text-headline-sm text-on-surface font-bold">Nairobi</span><span class="material-symbols-outlined text-[18px] text-secondary">multiple_stop</span><span class="font-headline-sm text-headline-sm text-on-surface font-bold">Mombasa</span></div><div class="flex items-center gap-2 mt-1"><span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm">Direct</span><span class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">schedule</span> 8h 30m</span><span class="font-body-sm text-body-sm text-on-surface-variant">â€¢ 24 departures</span></div></div><div class="flex flex-col items-end"><span class="font-body-sm text-body-sm text-on-surface-variant text-[11px]">Starts from</span><span class="font-price-lg text-price-lg text-primary font-black">KSh 1,800</span></div></div><div class="flex items-center justify-between pt-2"><div class="flex items-center gap-1.5 text-tertiary-container font-label-sm text-label-sm"><span class="material-symbols-outlined text-[15px]">electric_bolt</span><span>Filling fast: 6 seats left</span></div><button class="px-3.5 py-1.5 rounded-full bg-surface-container-high hover:bg-secondary hover:text-on-secondary text-on-surface font-label-md text-label-md transition-colors font-semibold">Book Now</button></div></div><div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-shadow flex flex-col space-y-2.5"><div class="flex items-start justify-between"><div class="flex flex-col"><div class="flex items-center gap-1.5"><span class="font-headline-sm text-headline-sm text-on-surface font-bold">Nairobi</span><span class="material-symbols-outlined text-[18px] text-secondary">multiple_stop</span><span class="font-headline-sm text-headline-sm text-on-surface font-bold">Kisumu</span></div><div class="flex items-center gap-2 mt-1"><span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm">Direct</span><span class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">schedule</span> 6h 45m</span><span class="font-body-sm text-body-sm text-on-surface-variant">â€¢ 18 departures</span></div></div><div class="flex flex-col items-end"><span class="font-body-sm text-body-sm text-on-surface-variant text-[11px]">Starts from</span><span class="font-price-lg text-price-lg text-primary font-black">KSh 1,500</span></div></div><div class="flex items-center justify-between pt-2"><div class="flex items-center gap-1.5 text-on-surface-variant font-label-sm text-label-sm"><span class="material-symbols-outlined text-[15px]">airline_seat_recline_extra</span><span>Extra legroom available</span></div><button class="px-3.5 py-1.5 rounded-full bg-surface-container-high hover:bg-secondary hover:text-on-secondary text-on-surface font-label-md text-label-md transition-colors font-semibold">Book Now</button></div></div><div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-shadow flex flex-col space-y-2.5"><div class="flex items-start justify-between"><div class="flex flex-col"><div class="flex items-center gap-1.5"><span class="font-headline-sm text-headline-sm text-on-surface font-bold">Nairobi</span><span class="material-symbols-outlined text-[18px] text-secondary">multiple_stop</span><span class="font-headline-sm text-headline-sm text-on-surface font-bold">Nakuru</span></div><div class="flex items-center gap-2 mt-1"><span class="px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm">Frequent Local</span><span class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">schedule</span> 2h 30m</span></div></div><div class="flex flex-col items-end"><span class="font-body-sm text-body-sm text-on-surface-variant text-[11px]">Starts from</span><span class="font-price-lg text-price-lg text-primary font-black">KSh 600</span></div></div><div class="flex items-center justify-between pt-2"><div class="flex items-center gap-1.5 text-on-surface-variant font-label-sm text-label-sm"><span class="material-symbols-outlined text-[15px]">departure_board</span><span>Departs every 20 mins</span></div><button class="px-3.5 py-1.5 rounded-full bg-surface-container-high hover:bg-secondary hover:text-on-secondary text-on-surface font-label-md text-label-md transition-colors font-semibold">Book Now</button></div></div></div>
+</div>
+<!-- Trust & Comfort Footer Banner -->
+<div class="flex items-center justify-around p-space-sm rounded-xl bg-surface-container-low text-on-surface-variant"><div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-secondary text-[18px]">security</span><span class="font-label-sm text-label-sm">Safe Travel Guarantee</span></div><div class="w-1 h-1 rounded-full bg-outline-variant"></div><div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-secondary text-[18px]">currency_exchange</span><span class="font-label-sm text-label-sm">Instant M-Pesa Refunds</span></div></div>
+</div>
+<script>
+  // Simple micro-interactions for swap & mode switcher
+  const swapBtn = document.getElementById('btn-swap');
+  const inputFrom = document.getElementById('input-from');
+  const inputTo = document.getElementById('input-to');
+
+  if (swapBtn && inputFrom && inputTo) {
+    swapBtn.addEventListener('click', () => {
+      const temp = inputFrom.value;
+      inputFrom.value = inputTo.value;
+      inputTo.value = temp;
+    });
+  }
+
+  const modeIntercity = document.getElementById('mode-intercity');
+  const modeLocal = document.getElementById('mode-local');
+
+  if (modeIntercity && modeLocal) {
+    modeIntercity.addEventListener('click', () => {
+      modeIntercity.className = "flex-1 py-2 rounded-full bg-primary text-on-primary font-label-lg text-label-lg shadow-sm flex items-center justify-center gap-1.5 transition-all";
+      modeLocal.className = "flex-1 py-2 rounded-full text-on-surface-variant font-label-lg text-label-lg flex items-center justify-center gap-1.5 transition-all";
+    });
+    modeLocal.addEventListener('click', () => {
+      modeLocal.className = "flex-1 py-2 rounded-full bg-primary text-on-primary font-label-lg text-label-lg shadow-sm flex items-center justify-center gap-1.5 transition-all";
+      modeIntercity.className = "flex-1 py-2 rounded-full text-on-surface-variant font-label-lg text-label-lg flex items-center justify-center gap-1.5 transition-all";
+    });
+  }
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]" data-active-classes="text-secondary"><div class="flex justify-around items-center h-16 px-space-xs"><a aria-current="page" class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] gap-0.5 transition-colors text-secondary" data-path="search" href="#"><span class="material-symbols-outlined text-[22px]">search</span><span class="font-label-sm text-label-sm">Search</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="my-trips" href="#"><span class="material-symbols-outlined text-[22px]">confirmation_number</span><span class="font-label-sm text-label-sm">My Trips</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="routes" href="#"><span class="material-symbols-outlined text-[22px]">alt_route</span><span class="font-label-sm text-label-sm">Routes</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors" data-path="profile" href="#"><span class="material-symbols-outlined text-[22px]">account_circle</span><span class="font-label-sm text-label-sm">Profile</span></a></div></nav>
+
+</body></html>

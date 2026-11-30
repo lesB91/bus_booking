@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><title>TransitGo</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "outline": "#6f797c", "tertiary-fixed": "#ffdcc3", "tertiary-fixed-dim": "#ffb77d", "on-secondary-fixed-variant": "#173bab", "on-primary-container": "#91d7ee", "outline-variant": "#bfc8cc", "primary-fixed-dim": "#8bd1e8", "on-tertiary-fixed-variant": "#6e3900", "on-background": "#141b2b", "surface-bright": "#f9f9ff", "error": "#ba1a1a", "secondary": "#3755c3", "on-primary-fixed-variant": "#004e5f", "tertiary-container": "#854600", "secondary-container": "#708cfd", "on-error-container": "#93000a", "surface-container-low": "#f1f3ff", "on-secondary-container": "#00217a", "on-tertiary-fixed": "#2f1500", "surface": "#f9f9ff", "inverse-on-surface": "#edf0ff", "surface-container-lowest": "#ffffff", "primary-fixed": "#b2ebff", "surface-tint": "#13677b", "secondary-fixed": "#dde1ff", "on-tertiary-container": "#ffbf8c", "surface-container-high": "#e1e8fd", "secondary-fixed-dim": "#b8c4ff", "on-surface": "#141b2b", "on-error": "#ffffff", "inverse-primary": "#8bd1e8", "on-surface-variant": "#3f484c", "primary-container": "#005f73", "surface-variant": "#dce2f7", "on-primary-fixed": "#001f27", "tertiary": "#633300", "on-secondary": "#ffffff", "inverse-surface": "#293040", "primary": "#004655", "surface-container": "#e9edff", "on-tertiary": "#ffffff", "on-secondary-fixed": "#001453", "surface-dim": "#d3daef", "on-primary": "#ffffff", "surface-container-highest": "#dce2f7", "error-container": "#ffdad6", "background": "#f9f9ff" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-md": "1rem", "space-xs": "0.25rem", "space-lg": "1.5rem", "space-xl": "2rem", "gutter-mobile": "0.75rem", "margin-mobile": "1rem", "space-sm": "0.5rem", "margin": "1rem", "gutter": "1rem" }, fontFamily: { "headline-lg-mobile": ["Inter"], "price-lg": ["Inter"], "headline-lg": ["Inter"], "display-lg-mobile": ["Inter"], "display-lg": ["Inter"], "timestamp-bold": ["Inter"], "body-sm": ["Inter"], "headline-md": ["Inter"], "label-md": ["Inter"], "body-md": ["Inter"], "body-lg": ["Inter"], "label-lg": ["Inter"], "label-sm": ["Inter"], "headline-sm": ["Inter"] }, fontSize: { "headline-lg-mobile": ["24px", {"lineHeight": "30px", "letterSpacing": "-0.01em", "fontWeight": "700"}], "price-lg": ["22px", {"lineHeight": "26px", "letterSpacing": "-0.01em", "fontWeight": "800"}], "headline-lg": ["28px", {"lineHeight": "34px", "letterSpacing": "-0.01em", "fontWeight": "700"}], "display-lg-mobile": ["30px", {"lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "800"}], "display-lg": ["36px", {"lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "800"}], "timestamp-bold": ["18px", {"lineHeight": "22px", "letterSpacing": "-0.01em", "fontWeight": "800"}], "body-sm": ["12px", {"lineHeight": "16px", "fontWeight": "400"}], "headline-md": ["20px", {"lineHeight": "26px", "fontWeight": "700"}], "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600"}], "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}], "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}], "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}], "label-sm": ["11px", {"lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "700"}], "headline-sm": ["18px", {"lineHeight": "24px", "fontWeight": "600"}] } } } };</script><style>@layer base{html,body{width:100%;margin:0;padding:0;background-color:#f9f9ff;color:#141b2b;}body{overscroll-behavior-y:none;font-family:'Inter',sans-serif;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}.material-symbols-outlined{font-variation-settings:'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 24;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head><body class="bg-surface text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="flex items-center justify-between px-margin-mobile h-6 pt-1 text-on-surface-variant font-label-sm text-label-sm select-none"><span>09:41</span><div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[14px]">signal_cellular_alt</span><span class="material-symbols-outlined text-[14px]">wifi</span><span class="material-symbols-outlined text-[15px]">battery_full</span></div></div><div class="h-14 px-margin-mobile flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-xs"><button aria-label="Back" class="w-11 h-11 -ml-1.5 flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container-low transition-colors" onclick="history.back()"><span class="material-symbols-outlined text-[24px]">arrow_back</span></button><img alt="TransitGo Bus Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrAHonE4ewJwWOlZq-UvQwSq91nooCRJM-r-GfKCKLlqborueV8Vud_exXn7EQ4HvAypcm1XDJlpykqeF-F8xkVkhNUEWBMEacN9PCpzm3zTTtO_Jb82agQA2D5b_pg7fFu7IGNhZzpILCkg3SHIGQTyG031X4fkcBhz3PSNlQgh9a7VgCoceliWfw5_ckUKEFUel6UaHPPsha1Hs-KoZ4d1a7uCeHrzXG1l6lB-E2gcbg"/><h1 class="font-headline-sm text-headline-sm text-on-surface leading-tight">Checkout</h1></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></header><main class="flex-1 flex flex-col relative w-full px-margin-mobile pt-20 pb-safe bg-surface"><div class="flex flex-col w-full pb-24">
+<!-- Trip Recap Sticky-style Summary Banner -->
+<div class="bg-primary-container text-on-primary-container p-space-md rounded-xl shadow-sm mb-space-md relative overflow-hidden">
+<div class="flex items-center justify-between gap-space-xs mb-space-xs">
+<div class="flex items-center gap-1.5 min-w-0">
+<span class="material-symbols-outlined text-[18px] text-primary-fixed shrink-0">directions_bus</span>
+<span class="font-headline-sm text-headline-sm font-bold text-surface-container-lowest truncate">Nairobi â†’ Kisumu</span>
+</div>
+<span class="bg-primary text-primary-fixed px-2.5 py-0.5 rounded-full font-label-sm text-label-sm uppercase tracking-wider shrink-0 font-bold">2 Seats</span>
+</div>
+<div class="flex items-center flex-wrap gap-y-1 gap-x-space-sm text-on-primary-container font-body-sm text-body-sm opacity-90">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">calendar_today</span>
+        Thu, Oct 24
+      </span>
+<span>â€¢</span>
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">schedule</span>
+        07:00 AM
+      </span>
+<span>â€¢</span>
+<span class="flex items-center gap-1 font-semibold text-primary-fixed">
+<span class="material-symbols-outlined text-[14px]">airline_seat_recline_normal</span>
+        Seats 4A, 4B
+      </span>
+</div>
+</div>
+<!-- Countdown Delight Callout -->
+<div class="flex items-center justify-between bg-tertiary-fixed text-on-tertiary-fixed px-space-md py-2.5 rounded-lg mb-space-md shadow-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary-container animate-pulse text-[18px]">lock_clock</span>
+<span class="font-label-md text-label-md font-semibold">Seats reserved for you</span>
+</div>
+<div class="font-label-md text-label-md font-extrabold bg-tertiary-container text-on-tertiary-container px-2 py-0.5 rounded-full" id="reserve-timer">08:42</div>
+</div>
+<!-- Passenger Form Card -->
+<section class="bg-surface-container-lowest text-on-surface rounded-xl p-space-md shadow-sm mb-space-md">
+<div class="flex items-center justify-between mb-space-md">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-full bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center font-label-md text-label-md font-bold">1</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">Passenger 1 (Primary Contact)</h2>
+</div>
+<span class="bg-surface-container-high text-primary font-label-sm text-label-sm px-2 py-0.5 rounded-full font-bold">Adult â€¢ 4A</span>
+</div>
+<div class="space-y-space-md">
+<!-- Full Name -->
+<div class="space-y-1">
+<label class="block font-label-sm text-label-sm text-on-surface-variant font-medium">Full Name (as per Govt. ID)</label>
+<div class="flex items-center bg-surface-container-low rounded-xl px-3 py-2.5 shadow-inner">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px] mr-2">badge</span>
+<input class="w-full bg-transparent text-on-surface font-body-md text-body-md font-semibold focus:outline-none" placeholder="Enter full name" type="text" value="Brian Omondi"/>
+</div>
+</div>
+<!-- Age & Gender Selection -->
+<div class="grid grid-cols-12 gap-space-sm">
+<div class="col-span-4 space-y-1">
+<label class="block font-label-sm text-label-sm text-on-surface-variant font-medium">Age</label>
+<div class="flex items-center bg-surface-container-low rounded-xl px-3 py-2.5 shadow-inner">
+<input class="w-full bg-transparent text-on-surface font-body-md text-body-md font-semibold focus:outline-none" max="110" min="1" type="number" value="29"/>
+</div>
+</div>
+<div class="col-span-8 space-y-1">
+<label class="block font-label-sm text-label-sm text-on-surface-variant font-medium">Gender</label>
+<div class="grid grid-cols-3 gap-1">
+<button class="gender-btn active py-2 rounded-xl text-center font-label-md text-label-md font-bold bg-primary text-on-primary shadow-sm transition-all" onclick="selectGender(this)" type="button">Male</button>
+<button class="gender-btn py-2 rounded-xl text-center font-label-md text-label-md font-semibold bg-surface-container-low text-on-surface-variant hover:bg-surface-container transition-all" onclick="selectGender(this)" type="button">Female</button>
+<button class="gender-btn py-2 rounded-xl text-center font-label-md text-label-md font-semibold bg-surface-container-low text-on-surface-variant hover:bg-surface-container transition-all" onclick="selectGender(this)" type="button">Other</button>
+</div>
+</div>
+</div>
+<!-- Contact Info -->
+<div class="space-y-space-md pt-1">
+<div class="space-y-1">
+<div class="flex items-center justify-between">
+<label class="font-label-sm text-label-sm text-on-surface-variant font-medium">Mobile Number</label>
+<span class="font-body-sm text-body-sm text-primary font-medium flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[13px]">sms</span> SMS e-ticket
+            </span>
+</div>
+<div class="flex items-center bg-surface-container-low rounded-xl px-3 py-2.5 shadow-inner">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px] mr-2">phone_iphone</span>
+<input class="w-full bg-transparent text-on-surface font-body-md text-body-md font-semibold focus:outline-none" type="tel" value="+254 712 345 678"/>
+</div>
+</div>
+<div class="space-y-1">
+<label class="block font-label-sm text-label-sm text-on-surface-variant font-medium">Email Address</label>
+<div class="flex items-center bg-surface-container-low rounded-xl px-3 py-2.5 shadow-inner">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px] mr-2">mail</span>
+<input class="w-full bg-transparent text-on-surface font-body-md text-body-md font-semibold focus:outline-none" type="email" value="brian.omondi@gmail.com"/>
+</div>
+</div>
+</div>
+<!-- Stops Section -->
+<div class="pt-2 space-y-space-sm">
+<!-- Boarding Point -->
+<div class="p-space-sm bg-surface-container-low rounded-xl">
+<div class="flex items-start gap-2.5">
+<div class="w-6 h-6 rounded-full bg-primary-fixed text-on-primary-fixed flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[16px]">trip_origin</span>
+</div>
+<div class="flex-1 min-w-0"><span class="font-label-sm text-label-sm text-primary font-bold uppercase tracking-wider block">Boarding Point (Selected)</span><p class="font-body-md text-body-md font-bold text-on-surface truncate">Nairobi Railways Terminus (Haile Selassie Ave)</p><div class="flex items-center gap-1.5 text-on-surface-variant font-body-sm text-body-sm mt-0.5"><span class="material-symbols-outlined text-[13px] text-tertiary-container">schedule</span><span>Report by 06:30 AM (Departs 07:00 AM)</span></div></div>
+<button class="text-primary font-label-sm text-label-sm font-bold self-center px-2 py-1 bg-surface-container-lowest rounded-lg shadow-sm" type="button">Change</button>
+</div>
+</div>
+<!-- Dropping Point -->
+<div class="p-space-sm bg-surface-container-low rounded-xl">
+<div class="flex items-start gap-2.5">
+<div class="w-6 h-6 rounded-full bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+</div>
+<div class="flex-1 min-w-0"><span class="font-label-sm text-label-sm text-secondary font-bold uppercase tracking-wider block">Dropping Point</span><p class="font-body-md text-body-md font-bold text-on-surface truncate">Kisumu Mega City / Bus Park</p><div class="flex items-center gap-1.5 text-on-surface-variant font-body-sm text-body-sm mt-0.5"><span class="material-symbols-outlined text-[13px]">pin_drop</span><span>Est. Arrival 01:45 PM</span></div></div>
+<button class="text-primary font-label-sm text-label-sm font-bold self-center px-2 py-1 bg-surface-container-lowest rounded-lg shadow-sm" type="button">Change</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Coach Visual Anchor -->
+<div class="bg-surface-container-lowest text-on-surface rounded-xl p-space-md shadow-sm mb-space-md flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<img class="w-14 h-14 object-cover rounded-lg shadow-sm shrink-0" data-alt="Modern premium high-speed intercity coach bus parked at an organized transit platform, comfortable seating seen through tinted glass windows, soft daylight illumination, clean Scandinavian transit photography style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeExRqEArUaS25le_dvJocSum_k_9F2afn2JYoPKPf4nFfJyVMyuumGPunaC4vJhKDgNtWjMfIxLs__Vug_jfcdp2bCXuLb2Kr1T4bLvp1oRKF6Vo0IIFSASTvJ-dm4APizoWETd1JWTSkh4EJK-a47yka871JlHJ9nivQFbWPlkouTku3WOUd6fFVbicEjF8peSyeLFTA0QpMA2I0WHWuFX5xhzUpvJKijxiHopjK"/>
+<div>
+<div class="flex items-center gap-1">
+<span class="font-label-md text-label-md font-bold text-on-surface">Easy Coach Scania High-Deck</span>
+<span class="material-symbols-outlined text-[16px] text-primary">verified</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Free Wi-Fi â€¢ Power Outlets â€¢ Reclining Seats</p>
+</div>
+</div>
+</div>
+<!-- Fare Breakdown Card -->
+<section class="bg-surface-container-lowest text-on-surface rounded-xl p-space-md shadow-sm mb-space-md">
+<div class="flex items-center justify-between mb-space-sm">
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">Fare Breakdown</h2>
+<span class="font-label-sm text-label-sm bg-primary-fixed-dim text-on-primary-fixed-variant px-2 py-0.5 rounded-full font-bold">2 Passengers</span>
+</div>
+<div class="space-y-space-xs font-body-md text-body-md"><div class="flex justify-between items-center py-1"><span class="text-on-surface-variant">Base Fare (2 seats Ã— KSh 1,500)</span><span class="font-semibold text-on-surface">KSh 3,000</span></div><div class="flex justify-between items-center py-1"><span class="text-on-surface-variant">Service &amp; County Transit Levy</span><span class="font-semibold text-on-surface">KSh 150</span></div><div class="flex justify-between items-center py-1 bg-surface-container-low px-2.5 rounded-lg"><div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-primary">sell</span><span class="font-medium text-primary">Promo: KARIBU10</span></div><span class="font-bold text-primary">-KSh 300</span></div><div class="pt-space-sm mt-space-xs flex justify-between items-baseline bg-surface-container-high p-space-sm rounded-xl"><div><span class="font-label-sm text-label-sm uppercase font-bold text-on-surface-variant block">Total Payable Amount</span><span class="font-body-sm text-body-sm text-on-surface-variant">Inclusive of all local transit surcharges</span></div><span class="font-price-lg text-price-lg font-extrabold text-on-surface">KSh 2,850</span></div></div>
+</section>
+<!-- Payment Methods Selection Card -->
+<section class="bg-surface-container-lowest text-on-surface rounded-xl p-space-md shadow-sm mb-space-md">
+<div class="flex items-center justify-between mb-space-sm">
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">Payment Method</h2>
+<div class="flex items-center gap-1 text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">lock</span> 256-bit Encrypted
+      </div>
+</div>
+<div class="space-y-space-sm" id="payment-options"><!-- M-Pesa / Safaricom (Express STK Push) --><label class="pay-option flex items-center justify-between p-space-sm rounded-xl bg-surface-container-high cursor-pointer transition-all"><div class="flex items-center gap-3"><div class="w-10 h-10 rounded-xl bg-surface-container-lowest flex items-center justify-center shadow-sm"><span class="material-symbols-outlined text-primary text-[24px]">phone_android</span></div><div><span class="font-label-lg text-label-lg font-bold block text-on-surface">M-Pesa / Safaricom (Express STK Push)</span><span class="font-body-sm text-body-sm text-primary font-medium">Instant mobile money prompt on +254 712 345 678</span></div></div><div class="w-6 h-6 rounded-full bg-primary flex items-center justify-center text-on-primary radio-indicator"><span class="material-symbols-outlined text-[16px]">check</span></div><input checked="" class="hidden" name="payment_method" onchange="handlePaymentChange(this)" type="radio" value="mpesa"/></label><!-- Airtel Money Kenya --><label class="pay-option flex items-center justify-between p-space-sm rounded-xl bg-surface-container-low cursor-pointer transition-all"><div class="flex items-center gap-3"><div class="w-10 h-10 rounded-xl bg-surface-container-lowest flex items-center justify-center shadow-sm"><span class="material-symbols-outlined text-on-surface-variant text-[24px]">account_balance_wallet</span></div><div><span class="font-label-lg text-label-lg font-bold block text-on-surface">Airtel Money Kenya</span><span class="font-body-sm text-body-sm text-on-surface-variant">Fast mobile wallet checkout</span></div></div><div class="w-6 h-6 rounded-full bg-surface-container-highest flex items-center justify-center text-transparent radio-indicator"><span class="material-symbols-outlined text-[16px]">check</span></div><input class="hidden" name="payment_method" onchange="handlePaymentChange(this)" type="radio" value="airtel"/></label><!-- Credit / Debit Card (Visa / Mastercard) --><label class="pay-option flex items-center justify-between p-space-sm rounded-xl bg-surface-container-low cursor-pointer transition-all"><div class="flex items-center gap-3"><div class="w-10 h-10 rounded-xl bg-surface-container-lowest flex items-center justify-center shadow-sm"><span class="material-symbols-outlined text-on-surface-variant text-[24px]">credit_card</span></div><div><span class="font-label-lg text-label-lg font-bold block text-on-surface">Credit / Debit Card (Visa / Mastercard)</span><span class="font-body-sm text-body-sm text-on-surface-variant">Card ending in â€¢â€¢â€¢â€¢ 4289</span></div></div><div class="w-6 h-6 rounded-full bg-surface-container-highest flex items-center justify-center text-transparent radio-indicator"><span class="material-symbols-outlined text-[16px]">check</span></div><input class="hidden" name="payment_method" onchange="handlePaymentChange(this)" type="radio" value="card"/></label></div>
+</section>
+<!-- Sticky Bottom Checkout Bar -->
+<div class="fixed bottom-0 left-0 right-0 z-40 bg-surface-container-lowest p-margin-mobile shadow-[0_-4px_16px_rgba(0,0,0,0.08)]">
+<div class="flex items-center gap-space-md max-w-lg mx-auto">
+<div class="shrink-0">
+<span class="font-label-sm text-label-sm text-on-surface-variant block font-medium">Total (2 Seats)</span>
+<span class="font-price-lg text-price-lg font-extrabold text-on-surface">KSh 2,850</span>
+</div>
+<button class="flex-1 h-12 rounded-full bg-primary hover:bg-on-primary-fixed-variant active:scale-[0.98] text-on-primary font-label-lg text-label-lg font-bold flex items-center justify-center gap-2 shadow-md transition-all" id="pay-btn" onclick="triggerCheckoutSuccess(this)" type="button"><span class="material-symbols-outlined text-[20px]">lock</span><span>Pay with M-Pesa KSh 2,850</span></button>
+</div>
+</div>
+<!-- Local Micro-interactions Script -->
+<script>
+    function selectGender(target) {
+      document.querySelectorAll('.gender-btn').forEach(btn => {
+        btn.classList.remove('bg-primary', 'text-on-primary', 'font-bold');
+        btn.classList.add('bg-surface-container-low', 'text-on-surface-variant', 'font-semibold');
+      });
+      target.classList.remove('bg-surface-container-low', 'text-on-surface-variant', 'font-semibold');
+      target.classList.add('bg-primary', 'text-on-primary', 'font-bold');
+    }
+
+    function handlePaymentChange(radioInput) {
+      const cards = document.querySelectorAll('.pay-option');
+      cards.forEach(card => {
+        card.classList.remove('bg-surface-container-high');
+        card.classList.add('bg-surface-container-low');
+        const indicator = card.querySelector('.radio-indicator');
+        indicator.classList.remove('bg-primary', 'text-on-primary');
+        indicator.classList.add('bg-surface-container-highest', 'text-transparent');
+      });
+
+      const activeCard = radioInput.closest('.pay-option');
+      activeCard.classList.remove('bg-surface-container-low');
+      activeCard.classList.add('bg-surface-container-high');
+      const activeIndicator = activeCard.querySelector('.radio-indicator');
+      activeIndicator.classList.remove('bg-surface-container-highest', 'text-transparent');
+      activeIndicator.classList.add('bg-primary', 'text-on-primary');
+    }
+
+    // Reservation Timer Countdown
+    let timeLeft = 8 * 60 + 42;
+    const timerElem = document.getElementById('reserve-timer');
+    if (timerElem) {
+      setInterval(() => {
+        if (timeLeft > 0) {
+          timeLeft--;
+          const m = String(Math.floor(timeLeft / 60)).padStart(2, '0');
+          const s = String(timeLeft % 60).padStart(2, '0');
+          timerElem.textContent = `${m}:${s}`;
+        }
+      }, 1000);
+    }
+
+    function triggerCheckoutSuccess(button) {
+      button.innerHTML = '<span class="material-symbols-outlined animate-spin text-[20px]">progress_activity</span><span>Processing Ticket...</span>';
+      button.disabled = true;
+      setTimeout(() => {
+        button.classList.remove('bg-primary');
+        button.classList.add('bg-primary-container', 'text-on-primary-container');
+        button.innerHTML = '<span class="material-symbols-outlined text-[20px]">check_circle</span><span>Booking Confirmed!</span>';
+      }, 1200);
+    }
+  </script>
+</div></main></body></html>
